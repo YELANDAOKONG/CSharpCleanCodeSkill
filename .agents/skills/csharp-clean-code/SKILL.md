@@ -1,5 +1,5 @@
 ---
-name: C# Clean Code
+name: csharp-clean-code
 description: >
   Use this skill when writing, reviewing, refactoring, or discussing C# code. Covers
   file-scoped namespaces, using declarations, naming conventions, pattern matching,
